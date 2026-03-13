@@ -9,6 +9,7 @@ and logging.
 
 ### iOS
 ```bash
+
 cd PermissionApp
 npm install
 cd ios && pod install && cd ..
